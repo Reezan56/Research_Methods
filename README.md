@@ -1,23 +1,18 @@
-
-1. Research question: 
+Research question: 
 How can machine learning be used to help smart wheelchairs learn and adapt to the movement behaviours and navigation preferences of users with physical disabilities?
- 
-2. Hypothesis:
-Smart wheelchairs equipped with machine learning algorithms can learn users' movement patterns and navigation preferences over time, improving personalised mobility assistance, navigation accuracy and user independence.  
 
-3. Evaluation:
-Topic Evaluation – Good:
-It is a relevant and interesting topic for research as it looks into how machine learning techniques can enhance assistive technology used by physically disabled people. Whereas conventional wheelchairs rely solely on the user to control its actions, machine-learning wheelchairs would be able to detect personal preferences for movement and navigating through certain routes. Such a study might enhance the personal mobility, make it less difficult to use a wheelchair.
-At the same time, it is a topic that can be researched because there are certain machine learning algorithms that could be analyzed for movement detection. Such algorithms include supervised and reinforcement learning and can be measured according to navigation accuracy, response time, ability to avoid obstacles and user satisfaction.
+
+Hypothesis: The wheelchairs powered by machine learning algorithms can learn the patterns of movement and navigation preference of their users in order to provide them with more personalized help with mobility and navigation and more independence.
+
+Evaluation: Topic Evaluation - Good: This is an appropriate topic for investigation as it studies the way machine learning techniques can improve the assistive technology that is used by people with physical disabilities. While traditional wheelchairs depend only on the control of their users, wheelchairs with machine learning will be able to identify the preferences of movements and routes of their users. Such a study may improve mobility and reduce the difficulty of using a wheelchair. However, this is also a good topic for research as there are some machine learning algorithms which can be studied for their movement detection capabilities. Such algorithms are supervised and reinforcement learning and can be measured by navigation accuracy, reaction time, ability to avoid obstacles and user satisfaction.
 
 Challenges:
-- Gathering enough data about user movements might be difficult.
-- There may be differences between individuals in their movement patterns and requirements.
-- It is necessary to take safety into account as mistakes in prediction can lead to accidents.
-- Building and testing the working prototype of a smart wheelchair might need special equipment.
+Collecting sufficient data on users’ movements may be challenging.
+There can be some discrepancies among users regarding their movement and needs.
+One should consider safety because any errors in predictions can cause an accident.
+Developing and testing the functional prototype of the smart wheelchair may require some special equipment.
+Proposed improvement: One can focus on a narrower topic and study the problem of using supervised and reinforcement learning to understand users’ movement patterns and customize the movement of wheelchairs of the disabled.
 
-Proposal for improvement:
-One can narrow down the topic and examine the issue of how supervised learning and reinforcement learning help determine individual movement patterns and personalize the navigation of wheelchairs for disabled people.
+Overall evaluation: Good. The topic is relevant, practical and researchable. However, focusing on a narrower topic and considering data, safety and testing challenges will make the research more realistic.
 
-General assessment: Good. The topic is relevant, applicable and researchable. However, narrowing it down and taking into account data availability, safety and testing issues will make the research more realistic.
 
